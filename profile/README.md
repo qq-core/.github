@@ -1,7 +1,7 @@
-<img src="https://raw.githubusercontent.com/a1eksis/qq/main/.github/qq-quokka.svg" alt="qq and a waving quokka" width="128">
+<img src="https://raw.githubusercontent.com/qq-core/qq/main/.github/qq-quokka.svg" alt="qq and a waving quokka" width="128">
 
-qq is a general-purpose language for coding agents. The goal is to get to tested code in less time, with fewer tokens.
+[qq](https://qq-lang.com/) is a general-purpose language for coding agents. The goal is to get to tested code in less time, with fewer tokens.
 
-Give your agent [llms.txt](https://github.com/a1eksis/qq/blob/main/llms.txt) and ask it to try one real task from your project.
+Try the [playground](https://qq-lang.com/play/) or give your agent [llms.txt](https://qq-lang.com/llms.txt) and ask it to try one real task from your project.
 
-[Compiler](https://github.com/a1eksis/qq) · [Examples](https://github.com/a1eksis/qq/tree/main/examples) · [What’s stable](https://github.com/a1eksis/qq/blob/main/STABILITY.md)
+[Compiler](https://github.com/qq-core/qq) · [Docs](https://qq-lang.com/docs/) · [Examples](https://github.com/qq-core/qq/tree/main/examples) · [Benchmarks](https://qq-lang.com/benchmarks/) · [What’s stable](https://github.com/qq-core/qq/blob/main/STABILITY.md)
