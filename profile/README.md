@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/qq-core/qq/main/.github/qq-quokka.svg" alt="qq and a waving quokka" width="128">
+<img src="https://raw.githubusercontent.com/qq-core/qq/main/.github/qq-quokka.svg" alt="qq with Cocoa the quokka waving" width="128">
 
 [qq](https://qq-lang.com/) is a general-purpose language for coding agents. The goal is to get to tested code in less time, with fewer tokens.
 
